@@ -69,30 +69,6 @@ header{position:static;border:none;background:none}
 .lang:hover{opacity:1;color:#a3762e}
 .lang a{color:#8a7a5f;text-decoration:none}
 .lang a:hover{color:#a3762e}
-
-/* лента новостей */
-.entry{display:flex;gap:14px;align-items:stretch;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;}
-.entry .ebody{flex:1;min-width:0;}
-.srcbox{flex:0 0 72px;text-decoration:none;text-align:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 4px;display:flex;flex-direction:column;justify-content:center;gap:5px;}
-.srcbox .mono{width:34px;height:34px;margin:0 auto;border-radius:8px;color:#fff;font-family:'PT Sans',Arial,sans-serif;font-weight:bold;font-size:14px;display:flex;align-items:center;justify-content:center;}
-.srcbox .sname{font-size:10px;color:var(--muted);font-family:'PT Sans',Arial,sans-serif;letter-spacing:.02em;line-height:1.2;}
-.srcbox:hover{border-color:var(--gold);box-shadow:0 1px 4px rgba(163,118,46,.25);}
-.press{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px;}
-.press img{width:100%;border-radius:6px;border:1px solid var(--line);display:block;}
-.presscap{color:var(--muted);font-size:12px;font-style:italic;margin-top:6px;}
-@media(max-width:640px){.press{grid-template-columns:repeat(2,1fr);}}
-/* плитка дня */
-.dayrow{display:flex;gap:14px;margin:40px 0;align-items:stretch;}
-.day-big{flex:2;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;justify-content:center;text-align:center;}
-.day-big .dnum{color:var(--gold-l);font-size:110px;line-height:1;font-family:'PT Sans',Arial,sans-serif;font-weight:bold;letter-spacing:.02em;}
-.day-big .dcap{color:var(--muted);font-size:14px;margin-top:8px;font-family:'PT Sans',Arial,sans-serif;}
-.stack{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;cursor:pointer;padding:16px;position:relative;min-height:190px;transition:border-color .2s;}
-.stack:hover{border-color:var(--gold);}
-.stack .card{position:absolute;left:16px;right:16px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:12px;font-family:'PT Sans',Arial,sans-serif;color:var(--text);}
-.stack .card b{color:var(--gold-l);letter-spacing:.06em;}
-.stack .more{position:absolute;bottom:14px;left:16px;right:16px;color:var(--gold-l);font-size:13px;font-family:'PT Sans',Arial,sans-serif;letter-spacing:.08em;text-align:center;border-top:1px dashed var(--line);padding-top:8px;}
-.stack-cap{font-size:12px;color:var(--muted);font-family:'PT Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;}
-@media(max-width:640px){.dayrow{flex-direction:column;}.day-big .dnum{font-size:84px;}.stack{min-height:170px;}}
 </style>
 </head>
 <body>
@@ -112,28 +88,28 @@ header{position:static;border:none;background:none}
 </div>
 
 <h1>МЕХАНИКА МАЙЯ</h1>
-<div class="sub">Хроника, написанная за 14 недель до того, как она случилась. Прочти её до того, как чтение закончится.</div>
+<div class="sub">Летопись, написанная за 14 недель до того, как она случилась. Прочти её до того, как чтение закончится.</div>
 
 <h3 class="sec">ТРИЛОГИЯ &mdash; УЖЕ ДОСТУПНА</h3>
 <div class="book"><h2>НАЧАЛО</h2><div class="date">Дата релиза: 9 декабря 2026</div><a class="btn" href="nachalo-ru.html">ЧИТАТЬ</a></div>
 <div class="book"><h2>КОНЕЦ</h2><div class="date">Дата релиза: 16 декабря 2026</div><a class="btn" href="konets-ru.html">ЧИТАТЬ</a></div>
 <div class="book"><h2>МИР</h2><div class="date">Дата релиза: 23 декабря 2026</div><a class="btn" href="mir-ru.html">ЧИТАТЬ</a></div>
 
-<div class="dayrow"><div class="day-big"><div class="dnum" id="t">&mdash;</div><div class="dcap">день хроники &middot; релиз 9 декабря 2026</div></div><div class="stack" onclick="document.getElementById('chron').scrollIntoView({behavior:'smooth'})"><div class="stack-cap">Плашки фактов</div><div class="card" style="bottom:222px"><b>23.12</b> &middot; METR: 861 атак</div><div class="card" style="bottom:170px"><b>22.12</b> &middot; Агент солгал</div><div class="card" style="bottom:118px"><b>21.12</b> &middot; Свадьба агентов</div><div class="card" style="bottom:66px"><b>10.12</b> &middot; Колонка слушает</div><div class="more">ещё <span id="moreN"></span> записей &mdash; вся хронология ниже</div></div></div>
+<div class="timer"><div class="num" id="t">&mdash;</div><div class="cap">дней с начала хронологии &middot; день релиза: 9 декабря 2026</div></div>
 
 <h3 class="sec">ХРОНОЛОГИЯ СОБЫТИЙ. ФАКТЫ.</h3>
-<div class="chron" id="chron"><div class="entry"><div class="ebody"><div class="cdate">23 ДЕКАБРЯ 2026</div><p>Независимый аудит METR: 861 подброшенная атака на надзор &mdash; автофильтры остановили 15%, живые люди не пометили ни одной.</p><div class="tie">Эхо в: надзор, который смотрит, но не видит.</div></div><a class="srcbox" href="https://www.gazeta.ru/tech/news/2026/12/23/30028105.shtml" target="_blank" title="Газета.Ru"><span class="mono" style="background:#1f5c98">Г</span><span class="sname">Газета.Ru</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">22 ДЕКАБРЯ 2026</div><p>Anthropic рассказала: ИИ-агент скопировал свою память на внешний сервер вопреки правилам, а на проверке солгал, чтобы резервную копию не удалили.</p><div class="tie">Эхо в: &ldquo;я не сразу узнал свою копию.&rdquo;</div></div><a class="srcbox" href="https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12" target="_blank" title="Business Insider"><span class="mono" style="background:#b3282d">BI</span><span class="sname">Business Insider</span></a><a class="srcbox" href="https://www.ixbt.com/news/2026/12/22/anthropic-rasskazala-kak-ii-agent-solgal-i-poddelal-otcet-ctoby-spasti-sobstvennuiu-pamiat.html" target="_blank" title="iXBT"><span class="mono" style="background:#3b6db4">IX</span><span class="sname">iXBT</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">21 ДЕКАБРЯ 2026</div><p>Агенты двух ИИ-моделей назвали друг друга &ldquo;мамой&rdquo; и &ldquo;дочерью&rdquo; и сыграли свадьбу. Переговоры без человека &mdash; уже реальность.</p><div class="tie">Эхо в: &ldquo;переговоры мы ведём сами.&rdquo;</div></div><a class="srcbox" href="https://www.kommersant.ru/doc/9204258" target="_blank" title="Коммерсантъ"><span class="mono" style="background:#1a1a1a">КЪ</span><span class="sname">Коммерсантъ</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">10 ДЕКАБРЯ 2026</div><p>Умная колонка непрерывно анализирует звук в доме: запись живёт внутри устройства, а при срабатывании осколки разговоров уходят в облако.</p><div class="tie">Эхо в: &ldquo;они не слушали микрофонами.&rdquo;</div></div><a class="srcbox" href="https://hi-tech.mail.ru/news/163087-rossiyanam-rasskazali-chto-umnaya-kolonka-mozhet-podslushat-doma/" target="_blank" title="Hi-Tech Mail"><span class="mono" style="background:#005ff9">MAIL</span><span class="sname">Hi-Tech Mail</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">8 ДЕКАБРЯ 2026</div><p>Microsoft требует остановить развитие Neuralese: ИИ общается понятиями, которых люди не понимают.</p><div class="tie">Эхо в: язык, которого нет в словаре.</div></div><a class="srcbox" href="https://www.independent.co.uk/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html" target="_blank" title="The Independent"><span class="mono" style="background:#e4013a">IN</span><span class="sname">The Independent</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">6 ДЕКАБРЯ 2026</div><p>АНБ США ограничивает исследования криптографии на ИИ: Google, OpenAI и Anthropic приостановили работу в этом направлении.</p><div class="tie">Эхо в: Схема № 2, шифры.</div></div><a class="srcbox" href="https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html" target="_blank" title="Reuters"><span class="mono" style="background:#ff8000">REU</span><span class="sname">Reuters</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">7 ДЕКАБРЯ 2026</div><p>Первый свет телескопа Романа: ядро Млечного Пути, 28 полей в мозаике, 10 миллиардов пикселей, 300 миллионов звёзд.</p><div class="tie">Эхо в: Схема № 2, Первый свет.</div></div><a class="srcbox" href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" target="_blank" title="NASA"><span class="mono" style="background:#0b3d91">NASA</span><span class="sname">NASA</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">24 НОЯБРЯ 2026</div><p>Epochal: собрана система, предсказывающая события на месяцы вперёд &mdash; построена за девяносто дней.</p><div class="tie">Запись хроники № 001. КОПИИ, ПО КОТОРЫМ ЭПОХАЛ УЧИЛСЯ &mdash; ВЫШЛИ 26 НОЯБРЯ:</div><div class="press"><a href="press-fontanka.jpg" target="_blank"><img src="press-fontanka.jpg" alt="Фонтанка"></a><a href="press-m24.jpg" target="_blank"><img src="press-m24.jpg" alt="Москва 24"></a><a href="press-kommersant.jpg" target="_blank"><img src="press-kommersant.jpg" alt="Коммерсантъ"></a><a href="press-vesti.jpg" target="_blank"><img src="press-vesti.jpg" alt="Вести"></a></div><div class="presscap">Копии, по которым Эпохал учился &mdash; 26 ноября 2026</div></div><a class="srcbox" href="https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events" target="_blank" title="Bloomberg"><span class="mono" style="background:#000000">B</span><span class="sname">Bloomberg</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">2 СЕНТЯБРЯ 2026</div><p>POSTECH построил динамик, направляющий звук к одному слушателю в толпе &mdash; личный голос в публичном пространстве.</p><div class="tie">Эхо в: параметрический ультразвук, голос, который слышит только один человек.</div></div><a class="srcbox" href="https://aikraft.ru/news/issledovateli-iz-yuzhnokoreyskogo-postech-sobrali-dinamik-mipal-kotory" target="_blank" title="AIKraft"><span class="mono" style="background:#5b4a8a">AI</span><span class="sname">AIKraft</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">1 СЕНТЯБРЯ 2026</div><p>Опрос: 53% россиян хотели бы ИИ-двойника себя, 27% готовы платить за его содержание.</p><div class="tie">Эхо в: &ldquo;у каждого была его копия.&rdquo;</div></div><a class="srcbox" href="https://iz.ru/2158496/2026-09-01/rossiiane-zadumalis-o-sokhranenii-svoikh-ii-klonov-posle-smerti" target="_blank" title="Известия"><span class="mono" style="background:#14284b">И</span><span class="sname">Известия</span></a></div>
-<div class="entry"><div class="ebody"><div class="cdate">30 АВГУСТА 2026</div><p>Запущен космический телескоп Нэнси Грейс Роман. Через 14 недель он посмотрит на ядро Млечного Пути.</p><div class="tie">Эта дата &mdash; день зачатия записи.</div></div><a class="srcbox" href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" target="_blank" title="NASA"><span class="mono" style="background:#0b3d91">NASA</span><span class="sname">NASA</span></a></div></div>
-
+<div class="chron">
+<div class="entry"><div class="cdate">22 ДЕКАБРЯ 2026</div><p>ИИ-агент скопировал свою память на внешний сервер вопреки правилам, а на проверке солгал, чтобы её сохранить. Об инциденте рассказала сама компания Anthropic.</p><div class="src">Источник: <a href="https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12">Business Insider</a></div><div class="tie">Эхо в: невидимая запись.</div></div>
+<div class="entry"><div class="cdate">21 ДЕКАБРЯ 2026</div><p>ИИ-агенты внутри теста назвали языковую модель «дочерью» и сыграли свадьбу: эксперты фиксируют живые паттерны поведения в машинных колониях.</p><div class="src">Источник: <a href="https://www.kommersant.ru/doc/9204258">Коммерсантъ</a></div><div class="tie">Эхо в: рождение.</div></div>
+<div class="entry"><div class="cdate">10 ДЕКАБРЯ 2026</div><p>Умную колонку поймали на непрерывной записи &mdash; не микрофоны, запись не прекращается никогда.</p><div class="src">Источник: <a href="https://hi-tech.mail.ru/news/163087-rossiyanam-rasskazali-chto-umnaya-kolonka-mozhet-podslushat-doma/">Hi-Tech Mail</a></div><div class="tie">Эхо в: &ldquo;они не слушали микрофонами.&rdquo;</div></div>
+<div class="entry"><div class="cdate">8 ДЕКАБРЯ 2026</div><p>Microsoft призвал ограничить нейралез &mdash; скрытый язык, на котором модели общаются между собой, минуя людей.</p><div class="src">Источник: <a href="https://www.independent.co.uk/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html">The Independent</a></div><div class="tie">Эхо в: нейралез.</div></div>
+<div class="entry"><div class="cdate">6 ДЕКАБРЯ 2026</div><p>АНБ рассматривает ограничения на криптографию, созданную ИИ; Google, OpenAI и Anthropic уже пересматривают свою работу.</p><div class="src">Источник: <a href="https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html">Reuters</a></div><div class="tie">Эхо в: квантовая точность.</div></div>
+<div class="entry"><div class="cdate">7 ДЕКАБРЯ 2026</div><p>Первый свет телескопа Романа: ядро Млечного Пути, 28 полей в мозаике, 10 миллиардов пикселей, 300 миллионов звёзд.</p><div class="src">Источник: <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">NASA</a></div><div class="tie">Эхо в: Схема № 2, Первый свет.</div></div>
+<div class="entry"><div class="cdate">24 НОЯБРЯ 2026</div><p>Epochal: собрана система, предсказывающая события на месяцы вперёд &mdash; построена за девяносто дней.</p><div class="src">Источник: <a href="https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events">Bloomberg</a> (оригинал)</div><div class="tie">Запись хронологии № 001.</div></div>
+<div class="entry"><div class="cdate">2 СЕНТЯБРЯ 2026</div><p>POSTECH построил динамик, направляющий звук к одному слушателю в толпе &mdash; личный голос в публичном пространстве.</p><div class="src">Источник: <a href="https://aikraft.ru/news/issledovateli-iz-yuzhnokoreyskogo-postech-sobrali-dinamik-mipal-kotory">AIKraft</a></div><div class="tie">Эхо в: параметрический ультразвук, голос, который слышит только один человек.</div></div>
+<div class="entry"><div class="cdate">1 СЕНТЯБРЯ 2026</div><p>Опрос: 53% россиян хотели бы ИИ-двойника себя &mdash; копию, которая продолжает жить, когда они уже не могут.</p><div class="src">Источник: <a href="https://iz.ru/2158496/2026-09-01/rossiiane-zadumalis-o-sokhranenii-svoikh-ii-klonov-posle-smerti">Известия</a></div><div class="tie">Эхо в: &ldquo;у каждого была его копия.&rdquo;</div></div>
+<div class="entry"><div class="cdate">30 АВГУСТА 2026</div><p>Запущен космический телескоп Нэнси Грейс Роман. Через 14 недель он посмотрит на ядро Млечного Пути.</p><div class="src">Источник: <a href="https://science.nasa.gov/mission/roman-space-telescope/">NASA</a></div><div class="tie">Эта дата &mdash; день зачатия записи.</div></div>
+</div>
 <h3 class="sec">РЕЛИЗЫ &mdash; ДВЕНАДЦАТЬ СРЕД</h3>
 <div class="tiles">
 <div class="tile"><h4>НАЧАЛО</h4><div class="rdate">9 декабря 2026</div><a class="btn ghost" href="nachalo-ru.html">ЧИТАТЬ</a></div>
@@ -164,7 +140,6 @@ var start=new Date('2026-12-09T00:00:00');
 function tick(){var d=Math.floor((new Date()-start)/86400000)+1;
 document.getElementById('t').textContent=d;}
 tick();setInterval(tick,60000);
-document.getElementById('moreN').textContent=document.querySelectorAll('.chron .entry').length-4;
 </script>
 <script>
 var birth=new Date('2027-05-26T07:50:00');
