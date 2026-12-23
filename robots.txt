@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*.mp4$
+
+Sitemap: https://epochal.site/sitemap.xml
